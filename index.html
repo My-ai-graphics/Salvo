@@ -1,0 +1,433 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Holiday gate greeting</title>
+<meta name="claude:search" content="An animated Christmas greeting scene cropped to a sliding gate in dry, snowless scrubland. A black pickup truck with a Christmas tree and presents in the bed and a George and Laura license plate drives up a dirt road, stops, the gate slides open, and the truck drives through toward a lit house. Stone pillars wear wreaths, the gate carries a Merry Christmas banner, thin dry trees and cacti fill the background, and the caption reads Happy Holidays to our Neighbors.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&display=swap">
+<style>
+  /* Layout: a portrait dusk card cropped to the gate, scene on top, greeting centred beneath. Single dark look by choice. */
+  :root {
+    --night: #0b1230;
+    --cream: #f7ead0;
+    --gold: #f0c04a;
+    --red: #c8202c;
+    --pine: #1d5a3a;
+    --display: 'Mountains of Christmas', 'Georgia', serif;
+    color-scheme: dark;
+  }
+  html, body { margin: 0; }
+  body {
+    background: var(--night);
+    color: var(--cream);
+    padding-block: 20px 36px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+  main { max-width: 520px; margin: 0 auto; }
+  svg.scene { display: block; width: 100%; height: auto; border-radius: 14px; background: #0d1535; }
+  h1 {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(28px, 7vw, 46px);
+    line-height: 1.1;
+    text-align: center;
+    margin: 22px 0 0;
+    color: var(--cream);
+    text-wrap: balance;
+    letter-spacing: .01em;
+  }
+  .banner-text { font-family: var(--display); font-weight: 700; }
+  .plate-text { font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; font-weight: 800; }
+  .tw { animation: tw 1.5s ease-in-out infinite alternate; animation-delay: var(--d, 0s); }
+  @keyframes tw { from { opacity: .25; } to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .tw { animation: none; } }
+</style>
+
+<main>
+<svg class="scene" viewBox="496 120 348 420" role="img" aria-label="A black pickup truck with a Christmas tree in its bed and a George and Laura license plate drives up a dry dirt road, stops, and drives through a sliding gate that slides open. Wreaths hang on the stone pillars, a Merry Christmas banner hangs on the gate, and thin dry trees and cacti fill the background.">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1233"/>
+      <stop offset=".55" stop-color="#37336b"/>
+      <stop offset="1" stop-color="#d9806a"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8e785a"/>
+      <stop offset="1" stop-color="#b8a07a"/>
+    </linearGradient>
+    <linearGradient id="dirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d5b3a"/>
+      <stop offset="1" stop-color="#5a3f2c"/>
+    </linearGradient>
+    <pattern id="brick" width="28" height="20" patternUnits="userSpaceOnUse">
+      <rect width="28" height="20" fill="#77727f"/>
+      <path d="M0 .75H28M0 10.75H28M14 0V10M0 10V20" stroke="#58535f" stroke-width="1.5" fill="none"/>
+    </pattern>
+
+    <!-- wreath, centred on origin -->
+    <g id="wreath-t">
+      <circle r="26" fill="none" stroke="#1b5e30" stroke-width="16"/>
+      <circle r="26" fill="none" stroke="#3f9a4c" stroke-width="8" stroke-dasharray="3 5"/>
+      <circle r="31" fill="none" stroke="#2f7d3a" stroke-width="3" stroke-dasharray="2 7"/>
+      <circle cx="24.4" cy="8.9" r="3.4" fill="#d3202c"/>
+      <circle cx="6.7" cy="25.1" r="3.4" fill="#d3202c"/>
+      <circle cx="-16.7" cy="19.9" r="3.4" fill="#d3202c"/>
+      <circle cx="-24.4" cy="-8.9" r="3.4" fill="#d3202c"/>
+      <circle cx="-6.7" cy="-25.1" r="3.4" fill="#d3202c"/>
+      <circle cx="16.7" cy="-19.9" r="3.4" fill="#d3202c"/>
+      <circle cx="25.6" cy="-4.5" r="3.4" fill="#d3202c"/>
+      <circle class="tw" style="--d:.1s" cx="-22" cy="9" r="2.6" fill="#ffe27a"/>
+      <circle class="tw" style="--d:.5s" cx="-12" cy="-23" r="2.6" fill="#ffe27a"/>
+      <circle class="tw" style="--d:.9s" cx="14" cy="23" r="2.6" fill="#ffe27a"/>
+      <circle class="tw" style="--d:.3s" cx="22" cy="-13" r="2.6" fill="#ffe27a"/>
+      <path d="M0,27 L-9,48 L-3,45 L0,50 L3,45 L9,48 Z" fill="#a6141f"/>
+      <ellipse cx="-8" cy="26" rx="9.5" ry="5.5" transform="rotate(-25 -8 26)" fill="#d8232f"/>
+      <ellipse cx="8" cy="26" rx="9.5" ry="5.5" transform="rotate(25 8 26)" fill="#d8232f"/>
+      <circle cx="0" cy="27" r="4.2" fill="#b3161f"/>
+    </g>
+
+    <!-- stone gate pillar, left edge at x=0 -->
+    <g id="pillar-t">
+      <rect x="0" y="172" width="56" height="203" fill="url(#brick)"/>
+      <rect x="40" y="172" width="16" height="203" fill="#000" opacity=".2"/>
+      <rect x="-6" y="160" width="68" height="14" rx="2" fill="#8d8997"/>
+      <rect x="-6" y="170" width="68" height="4" fill="#000" opacity=".18"/>
+      <rect x="-4" y="366" width="64" height="9" fill="#625d6b"/>
+    </g>
+
+    <!-- columnar cactus, base on origin -->
+    <g id="cactus-t">
+      <rect x="-6" y="-62" width="12" height="62" rx="6" fill="#3f6a3a"/>
+      <rect x="-21" y="-46" width="9" height="24" rx="4.5" fill="#3f6a3a"/>
+      <rect x="-21" y="-28" width="17" height="8" rx="4" fill="#3f6a3a"/>
+      <rect x="12" y="-54" width="9" height="28" rx="4.5" fill="#3f6a3a"/>
+      <rect x="3" y="-34" width="18" height="8" rx="4" fill="#3f6a3a"/>
+      <path d="M0,-58 V0 M-16.5,-44 V-24 M16.5,-52 V-28" stroke="#2d5230" stroke-width="1.2" fill="none"/>
+    </g>
+  </defs>
+
+  <!-- sky -->
+  <rect x="480" y="100" width="380" height="230" fill="url(#sky)"/>
+  <g id="stars"></g>
+
+  <!-- dry hills and ground -->
+  <path d="M480,300 C560,262 640,286 700,272 S800,250 860,268 V340 H480 Z" fill="#46364a"/>
+  <path d="M480,318 C560,306 640,326 700,314 S800,304 860,320 V550 H480 Z" fill="url(#ground)"/>
+  <g id="tufts"></g>
+
+  <!-- thin dry forest -->
+  <g id="forest"></g>
+
+  <!-- dirt road: runs from the foreground, through the gate, up to the house -->
+  <path d="M659,300 L681,300 L943,540 L397,540 Z" fill="url(#dirt)"/>
+  <path d="M666,300 L570,540 M674,300 L770,540" stroke="#4a3322" stroke-width="3" fill="none" opacity=".5"/>
+  <g fill="#a98764" opacity=".7">
+    <circle cx="640" cy="500" r="3"/><circle cx="702" cy="470" r="2.4"/><circle cx="600" cy="522" r="3"/>
+    <circle cx="738" cy="520" r="2.8"/><circle cx="662" cy="432" r="2.2"/><circle cx="692" cy="402" r="2.2"/>
+  </g>
+
+  <!-- house -->
+  <g transform="translate(15 0)">
+    <rect x="690" y="238" width="10" height="22" fill="#2c2438"/>
+    <rect x="622" y="268" width="66" height="34" fill="#4a3b52"/>
+    <polygon points="613,271 655,243 697,271" fill="#2c2438"/>
+    <rect x="632" y="278" width="13" height="13" fill="#ffd56a"/>
+    <rect x="665" y="278" width="13" height="13" fill="#ffd56a"/>
+    <rect x="649" y="283" width="12" height="19" fill="#7c3b2a"/>
+    <circle class="tw" style="--d:.1s" cx="625" cy="272" r="2.2" fill="#ff5a5a"/>
+    <circle class="tw" style="--d:.5s" cx="640" cy="263" r="2.2" fill="#ffd95a"/>
+    <circle class="tw" style="--d:.9s" cx="655" cy="250" r="2.2" fill="#6ec8ff"/>
+    <circle class="tw" style="--d:.3s" cx="670" cy="263" r="2.2" fill="#ff5a5a"/>
+    <circle class="tw" style="--d:.7s" cx="685" cy="272" r="2.2" fill="#ffd95a"/>
+  </g>
+
+  <!-- fences either side of the gate -->
+  <g fill="#3a2f3d">
+    <rect x="300" y="300" width="220" height="6"/>
+    <rect x="300" y="340" width="220" height="6"/>
+    <rect x="820" y="300" width="160" height="6"/>
+    <rect x="820" y="340" width="160" height="6"/>
+  </g>
+  <g id="posts" fill="#4a3d4d"></g>
+
+  <!-- the truck sits here once it is past the gate -->
+  <g id="backLayer"></g>
+
+  <!-- sliding gate panel (slides right, behind the right pillar) -->
+  <g id="panel">
+    <rect x="580" y="240" width="180" height="8" fill="#23262e"/>
+    <rect x="580" y="366" width="180" height="8" fill="#23262e"/>
+    <g id="bars" fill="#2d3039"></g>
+    <circle cx="602" cy="377" r="5" fill="#15171c"/>
+    <circle cx="738" cy="377" r="5" fill="#15171c"/>
+    <!-- banner on the gate -->
+    <path d="M586,284 H754 L746,309 L754,334 H586 L594,309 Z" fill="#c8202c"/>
+    <path d="M591,288 H749 L742,309 L749,330 H591 L598,309 Z" fill="none" stroke="#f0c04a" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text class="banner-text" x="670" y="316" text-anchor="middle" font-size="22" fill="#fff6dc" textLength="136" lengthAdjust="spacingAndGlyphs">Merry Christmas</text>
+    <g fill="#2f7d3a">
+      <ellipse cx="592" cy="283" rx="9" ry="3.6" transform="rotate(-30 592 283)"/>
+      <ellipse cx="598" cy="287" rx="9" ry="3.6" transform="rotate(25 598 287)"/>
+      <ellipse cx="748" cy="283" rx="9" ry="3.6" transform="rotate(30 748 283)"/>
+      <ellipse cx="742" cy="287" rx="9" ry="3.6" transform="rotate(-25 742 287)"/>
+    </g>
+    <g fill="#d3202c"><circle cx="595" cy="286" r="2.8"/><circle cx="599" cy="284" r="2.8"/><circle cx="745" cy="286" r="2.8"/><circle cx="741" cy="284" r="2.8"/></g>
+  </g>
+
+  <!-- pillars, wreaths, garland -->
+  <g id="pillars"></g>
+  <path d="M576,190 Q670,246 764,190" fill="none" stroke="#173a26" stroke-width="3"/>
+  <g id="garland"></g>
+  <g id="wreaths"></g>
+  <g id="cacti"></g>
+
+  <!-- the truck, seen from behind, drives away up the road -->
+  <g id="frontLayer">
+    <g id="truck">
+      <ellipse cx="0" cy="2" rx="66" ry="7" fill="#000" opacity=".35"/>
+      <g id="exhaust" fill="#d8d2c8"></g>
+      <rect x="-54" y="-20" width="18" height="20" rx="4" fill="#08080a"/>
+      <rect x="36" y="-20" width="18" height="20" rx="4" fill="#08080a"/>
+      <g id="tbody">
+        <!-- cab, seen over the bed -->
+        <rect x="-50" y="-118" width="100" height="44" rx="12" fill="#0e0f13"/>
+        <rect x="-38" y="-111" width="76" height="24" rx="6" fill="#2f3a4c"/>
+        <polygon points="-34,-87 -14,-111 -2,-111 -22,-87" fill="#fff" opacity=".18"/>
+        <!-- tree and presents in the bed -->
+        <polygon points="-26,-76 0,-112 26,-76" fill="#1d5a3a"/>
+        <polygon points="-20,-96 0,-128 20,-96" fill="#1a4c34"/>
+        <polygon points="-13,-114 0,-142 13,-114" fill="#17432f"/>
+        <circle cx="0" cy="-145" r="4" fill="#ffd95a"/>
+        <circle class="tw" style="--d:.2s" cx="-6" cy="-100" r="2.6" fill="#ff5a5a"/>
+        <circle class="tw" style="--d:.6s" cx="7" cy="-90" r="2.6" fill="#ffd95a"/>
+        <circle class="tw" style="--d:.0s" cx="-3" cy="-122" r="2.6" fill="#6ec8ff"/>
+        <circle class="tw" style="--d:.8s" cx="10" cy="-106" r="2.6" fill="#ff5a5a"/>
+        <circle class="tw" style="--d:.4s" cx="-14" cy="-82" r="2.6" fill="#ffd95a"/>
+        <rect x="-54" y="-92" width="26" height="16" fill="#e5b73c"/><rect x="-43" y="-92" width="4" height="16" fill="#c8202c"/>
+        <rect x="30" y="-88" width="22" height="12" fill="#2f7d3a"/><rect x="39" y="-88" width="4" height="12" fill="#fff6dc"/>
+        <!-- bed rim and tailgate -->
+        <rect x="-60" y="-78" width="120" height="8" rx="3" fill="#0b0c0f"/>
+        <rect x="-58" y="-72" width="116" height="44" rx="4" fill="#17181d"/>
+        <rect x="-53" y="-67" width="106" height="3" fill="#2b2d35"/>
+        <rect x="-57" y="-70" width="13" height="24" rx="3" fill="#7a1219"/>
+        <rect x="44" y="-70" width="13" height="24" rx="3" fill="#7a1219"/>
+        <rect id="tl1" x="-55" y="-68" width="9" height="20" rx="2" fill="#ff3b3b"/>
+        <rect id="tl2" x="46" y="-68" width="9" height="20" rx="2" fill="#ff3b3b"/>
+        <!-- license plate -->
+        <rect x="-21" y="-50" width="42" height="21" rx="2.5" fill="#f4f2ea"/>
+        <rect x="-19.5" y="-48.5" width="39" height="18" rx="1.5" fill="none" stroke="#25408f" stroke-width="1"/>
+        <text class="plate-text" x="0" y="-39.5" text-anchor="middle" font-size="8" fill="#1b2a5a" textLength="31" lengthAdjust="spacingAndGlyphs">GEORGE</text>
+        <text class="plate-text" x="0" y="-32.5" text-anchor="middle" font-size="7.5" fill="#1b2a5a" textLength="31" lengthAdjust="spacingAndGlyphs">&amp; LAURA</text>
+        <!-- wreath on the tailgate -->
+        <circle cx="0" cy="-60" r="7" fill="none" stroke="#2f7d3a" stroke-width="4"/>
+        <circle cx="-5" cy="-62" r="1.5" fill="#d3202c"/><circle cx="5" cy="-62" r="1.5" fill="#d3202c"/><circle cx="0" cy="-53" r="2.6" fill="#d3202c"/>
+        <rect x="-58" y="-26" width="116" height="9" rx="3" fill="#b9bdc7"/>
+        <rect x="-58" y="-20" width="116" height="3" fill="#8a8e99"/>
+        <g id="truckLights"></g>
+        <circle id="tg1" cx="-50" cy="-58" r="15" fill="#ff3b3b" opacity=".3"/>
+        <circle id="tg2" cx="50" cy="-58" r="15" fill="#ff3b3b" opacity=".3"/>
+      </g>
+    </g>
+  </g>
+</svg>
+
+<h1>Happy Holidays to our Neighbors</h1>
+</main>
+
+<script>
+(function () {
+  var NS = 'http://www.w3.org/2000/svg';
+  function $(id) { return document.getElementById(id); }
+  function mk(tag, attrs, parent) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function clone(id, transform, parent) {
+    var c = $(id).cloneNode(true);
+    c.removeAttribute('id');
+    c.setAttribute('transform', transform);
+    parent.appendChild(c);
+    return c;
+  }
+  var seed = 11;
+  function rnd() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var VX = 496, VW = 348, VY = 120;
+
+  // stars
+  var stars = $('stars');
+  for (var i = 0; i < 22; i++) {
+    var sx = VX + rnd() * VW, sy = VY + rnd() * 120;
+    var s = mk('circle', { cx: sx.toFixed(1), cy: sy.toFixed(1), r: (0.6 + rnd() * 1.1).toFixed(2), fill: '#fff6dc', 'class': 'tw' }, stars);
+    s.style.setProperty('--d', (rnd() * 1.5).toFixed(2) + 's');
+  }
+
+  // thin dry forest: skinny leaning trunks, a few bare branches, sparse olive leaves
+  var forest = $('forest');
+  function dryTree(x, by, h, col, sw) {
+    var lean = (rnd() - 0.5) * h * 0.22;
+    var cx = x + lean * 0.3, cy = by - h * 0.5, tx = x + lean, ty = by - h;
+    var d = 'M' + x.toFixed(1) + ',' + by + ' Q' + cx.toFixed(1) + ',' + cy.toFixed(1) + ' ' + tx.toFixed(1) + ',' + ty.toFixed(1);
+    var leaves = [];
+    var nb = 3 + Math.floor(rnd() * 3);
+    for (var i = 0; i < nb; i++) {
+      var f = 0.35 + rnd() * 0.55, om = 1 - f;
+      var bx = om * om * x + 2 * om * f * cx + f * f * tx;
+      var byy = om * om * by + 2 * om * f * cy + f * f * ty;
+      var dir = (i % 2 ? 1 : -1);
+      var len = h * (0.2 + rnd() * 0.22) * (1.15 - f * 0.55);
+      var ex = bx + dir * len * (0.7 + rnd() * 0.3), ey = byy - len * (0.35 + rnd() * 0.5);
+      d += ' M' + bx.toFixed(1) + ',' + byy.toFixed(1) + ' L' + ex.toFixed(1) + ',' + ey.toFixed(1);
+      d += ' M' + ((bx + ex) / 2).toFixed(1) + ',' + ((byy + ey) / 2).toFixed(1) + ' L' + (ex + dir * len * 0.25).toFixed(1) + ',' + (ey - len * 0.3).toFixed(1);
+      if (rnd() < 0.4) leaves.push([ex, ey, len]);
+    }
+    mk('path', { d: d, fill: 'none', stroke: col, 'stroke-width': sw, 'stroke-linecap': 'round' }, forest);
+    for (var j = 0; j < leaves.length; j++) {
+      mk('ellipse', { cx: leaves[j][0].toFixed(1), cy: leaves[j][1].toFixed(1), rx: (leaves[j][2] * 0.28).toFixed(1), ry: (leaves[j][2] * 0.13).toFixed(1), fill: '#6d6a3c', opacity: 0.55 }, forest);
+    }
+  }
+  var rows = [
+    { by: 304, hMin: 34, hMax: 50, col: '#53424f', sw: 1.0, step: 13 },
+    { by: 315, hMin: 48, hMax: 68, col: '#3d3039', sw: 1.4, step: 17 },
+    { by: 327, hMin: 62, hMax: 92, col: '#2b232a', sw: 1.9, step: 24 }
+  ];
+  for (var r = 0; r < rows.length; r++) {
+    var row = rows[r];
+    for (var tx = 476; tx < 866; tx += row.step * (0.7 + rnd() * 0.7)) {
+      dryTree(tx, row.by + (rnd() - 0.5) * 4, row.hMin + rnd() * (row.hMax - row.hMin), row.col, row.sw);
+    }
+  }
+
+  // dry grass tufts on the bare ground, kept off the road
+  var tufts = $('tufts');
+  for (var q = 0; q < 46; q++) {
+    var ty = 328 + rnd() * 96;
+    var txx = VX + rnd() * VW;
+    var half = 1.093 * (ty - 290) + 12;
+    if (Math.abs(txx - 670) < half) continue;
+    var sc = 0.8 + (ty - 328) / 96 * 0.9;
+    var dd = 'M' + txx.toFixed(1) + ',' + ty.toFixed(1) +
+      ' l' + (-3 * sc).toFixed(1) + ',' + (-8 * sc).toFixed(1) +
+      ' M' + txx.toFixed(1) + ',' + ty.toFixed(1) + ' l0,' + (-10 * sc).toFixed(1) +
+      ' M' + txx.toFixed(1) + ',' + ty.toFixed(1) + ' l' + (3 * sc).toFixed(1) + ',' + (-8 * sc).toFixed(1);
+    mk('path', { d: dd, stroke: '#7c6a3e', 'stroke-width': 1.2, fill: 'none', 'stroke-linecap': 'round' }, tufts);
+  }
+
+  // fence posts and gate bars
+  var posts = $('posts');
+  for (var x = 306; x < 520; x += 30) mk('rect', { x: x, y: 284, width: 6, height: 92 }, posts);
+  for (var x2 = 826; x2 < 960; x2 += 30) mk('rect', { x: x2, y: 284, width: 6, height: 92 }, posts);
+  var bars = $('bars');
+  for (var b = 0; b < 11; b++) mk('rect', { x: 590 + b * 15.5, y: 248, width: 4, height: 118 }, bars);
+
+  // pillars, wreaths, cacti
+  var pill = $('pillars');
+  clone('pillar-t', 'translate(520 0)', pill);
+  clone('pillar-t', 'translate(764 0)', pill);
+  var wr = $('wreaths');
+  clone('wreath-t', 'translate(548 258)', wr);
+  clone('wreath-t', 'translate(792 258)', wr);
+  var cac = $('cacti');
+  clone('cactus-t', 'translate(508 404)', cac);
+  clone('cactus-t', 'translate(842 398) scale(1.1)', cac);
+
+  // garland bulbs between the pillars
+  var gar = $('garland');
+  var cols = ['#ff4b4b', '#ffd95a', '#58d37a', '#6ec8ff'];
+  for (var g = 0; g < 11; g++) {
+    var u = (g + 0.5) / 11;
+    var gx = 576 + 188 * u;
+    var gy = 190 + 28 * 4 * u * (1 - u) + 4;
+    mk('circle', { cx: gx.toFixed(1), cy: gy.toFixed(1), r: 8, fill: cols[g % 4], opacity: .25 }, gar);
+    var bulb = mk('circle', { cx: gx.toFixed(1), cy: gy.toFixed(1), r: 4.2, fill: cols[g % 4], 'class': 'tw' }, gar);
+    bulb.style.setProperty('--d', (g * 0.17).toFixed(2) + 's');
+  }
+
+  // lights along the truck bed rim
+  var tl = $('truckLights');
+  for (var l = 0; l < 10; l++) {
+    var lb = mk('circle', { cx: -54 + l * 12, cy: -79, r: 2.6, fill: cols[l % 4], 'class': 'tw' }, tl);
+    lb.style.setProperty('--d', (l * 0.13).toFixed(2) + 's');
+  }
+
+  // exhaust puffs
+  var exh = $('exhaust'), puffs = [];
+  for (var p = 0; p < 3; p++) puffs.push(mk('circle', { r: 3, cx: 30, cy: -6, opacity: 0 }, exh));
+
+  // motion
+  var T = 18;
+  function easeOut(u) { return 1 - Math.pow(1 - u, 3); }
+  function easeIn(u) { return u * u; }
+  function easeIO(u) { return u < .5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2; }
+  // z is distance from the viewer; scale = 1/z and the ground line sits at 290 + 100/z
+  function truckZ(t) {
+    if (t < 5) return 0.555 + (0.82 - 0.555) * easeOut(t / 5);
+    if (t < 10.2) return 0.82;
+    return 0.82 + (4.5 - 0.82) * easeIn(Math.min(1, (t - 10.2) / 5.8));
+  }
+  function gateOpen(t) {
+    if (t < 6.5) return 0;
+    if (t < 9.5) return easeIO((t - 6.5) / 3);
+    if (t < 13) return 1;
+    if (t < 15.5) return 1 - easeIO((t - 13) / 2.5);
+    return 0;
+  }
+  var truck = $('truck'), tbody = $('tbody'), panel = $('panel');
+  var front = $('frontLayer'), back = $('backLayer');
+  var tl1 = $('tl1'), tl2 = $('tl2'), tg1 = $('tg1'), tg2 = $('tg2');
+  var lastZ = null, inBack = false;
+  function frame(t, dt) {
+    var tt = t % T;
+    var z = truckZ(tt);
+    var dz = lastZ === null ? 0 : z - lastZ;
+    if (dz < -0.5) dz = 0;
+    lastZ = z;
+    var speed = dt > 0 ? Math.abs(dz) / dt : 0;
+    var s = 1 / z, y = 290 + 100 * s;
+    var op = Math.min(1, tt / 0.6);
+    if (tt > 15) op = Math.max(0, (16 - tt) / 1);
+    var behind = y < 376;
+    if (behind !== inBack) {
+      (behind ? back : front).appendChild(truck);
+      inBack = behind;
+    }
+    var bounce = Math.sin(t * 30) * Math.min(1, speed / 0.25) * 1.4;
+    truck.setAttribute('transform', 'translate(670 ' + y.toFixed(1) + ') scale(' + s.toFixed(3) + ')');
+    truck.setAttribute('opacity', op.toFixed(2));
+    tbody.setAttribute('transform', 'translate(0 ' + bounce.toFixed(2) + ')');
+    var stopped = speed < 0.02;
+    var gl = stopped ? 0.9 : 0.3;
+    tg1.setAttribute('opacity', gl); tg2.setAttribute('opacity', gl);
+    tl1.setAttribute('fill', stopped ? '#ff7a6a' : '#ff3b3b'); tl2.setAttribute('fill', stopped ? '#ff7a6a' : '#ff3b3b');
+    panel.setAttribute('transform', 'translate(' + (190 * gateOpen(tt)).toFixed(1) + ' 0)');
+    var base = stopped ? .45 : 1;
+    for (var i = 0; i < puffs.length; i++) {
+      var ph = (t * 0.9 + i / puffs.length) % 1;
+      puffs[i].setAttribute('cx', (30 + ph * 12).toFixed(1));
+      puffs[i].setAttribute('cy', (-6 + ph * 10).toFixed(1));
+      puffs[i].setAttribute('r', (3 + ph * 7).toFixed(1));
+      puffs[i].setAttribute('opacity', ((1 - ph) * .4 * base).toFixed(2));
+    }
+  }
+
+  if (reduce) {
+    frame(5.5, 0);
+    return;
+  }
+  frame(0, 0);
+  var t0 = null;
+  var prev = 0;
+  function loop(ts) {
+    if (t0 === null) t0 = ts;
+    var t = (ts - t0) / 1000;
+    var dt = Math.min(0.05, t - prev);
+    prev = t;
+    frame(t, dt);
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+})();
+</script>
+
+</body></html>
